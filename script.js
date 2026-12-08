@@ -29,7 +29,7 @@ const PROJECTS = [
     solve: '요구사항을 출처와 함께 구조화하고 실제 코드 근거로 점검하는 흐름을 만들었습니다. 최종 QA에서 자동 테스트 147개, TypeScript·ESLint, 프로덕션 빌드, 1440·768·390px 반응형을 확인했습니다. 계정 간 교차 접근 차단 통합 테스트는 남은 과제입니다.',
     flow: ['회의록 · 피드백 입력 (PDF · DOCX · TXT)', 'AI 요구사항 추출 · 회의 변경 비교', 'GitHub 공개 저장소 코드 조회', '구현 판정 · 원본 인용 서버 검증', '리포트 · Supabase 저장 (RLS)'],
     img: 'catchup.jpg', imgNote: '메인 화면',
-    gallery: [['catchup-analyze.jpg', '새 분석: 문서 입력, GitHub 저장소, 단계별 진행 상태 화면'], ['catchup-compare.jpg', '새 분석: 1주차·5주차 회의록 변경 비교 결과 8건과 GitHub 저장소 조회 (2026.11.23 QA, Gemini)'], ['catchup-report.jpg', '분석 리포트: 요구사항 8건 판정 요약과 회의 변경 유형 (2026.11.23 QA)'], ['catchup-evidence.jpg', '분석 리포트: 판정 이유와 GitHub 원본으로 확인한 코드 근거 lib/validate.ts (2026.11.23 QA)']],
+    gallery: [['catchup-analyze.jpg', '새 분석: 문서 입력, GitHub 저장소, 단계별 진행 상태 화면'], ['catchup-compare.jpg', '새 분석: 1주차·5주차 회의록 변경 비교 결과 8건과 GitHub 저장소 조회 (2026.11.23 QA, Gemini)'], ['catchup-report.jpg', '분석 리포트: 요구사항 8건 판정 요약과 회의 변경 유형 (2026.11.23 QA)'], ['catchup-evidence.jpg', '분석 리포트: 판정 이유와 GitHub 원본으로 확인한 코드 근거 lib/validate.ts (2026.11.23 QA)'], ['award-catchup.jpg', 'NEXT AI 해커톤 장려상 상장 (2026.11.06)']],
     links: [['서비스', 'https://catchup-ai-liart.vercel.app/'], ['발표자료 PDF', 'assets/docs/catchup-ai-presentation.pdf'], ['GitHub', 'https://github.com/0613yunseo/catchup-ai']]
   },
   {
@@ -65,7 +65,7 @@ const PROJECTS = [
   },
   {
     id: 'haengdong', main: true, cat: 'backend',
-    period: '2026.03 ~ 진행중', org: '캡스톤디자인', team: '팀',
+    period: '2026.03 ~ 2026.12', org: '캡스톤디자인', team: '팀',
     title: '동행가드', sub: '전동 휠체어 이동 안전 보조 서비스',
     summary: '전동 휠체어 이용자가 이동 중 마주치는 장애물·단차·충돌 위험을 센서로 감지하고, 앱과 관리자 웹에서 위험 상태와 누적 위험 구간을 확인하는 서비스입니다.',
     stack: ['Spring Boot', 'REST API', 'MySQL', 'Kotlin', 'Jetpack Compose', 'React', 'TypeScript'],
@@ -91,7 +91,7 @@ const PROJECTS = [
   },
   {
     id: 'binteum', main: true, cat: 'backend',
-    period: '2026.03 ~ 진행중', org: '창업동아리 뉴클리어스', team: '팀',
+    period: '2026.03 ~ 2026.12', org: '창업동아리 뉴클리어스', team: '팀',
     title: '빈틈', sub: '목적 기반 카페 혼잡도 탐색 서비스 · PoC 완료, 본 개발 시작',
     summary: '현재 기획과 본 개발을 시작한 단계입니다(PoC는 완료). 방문 전에 카페의 현재·예상 혼잡도와 공부·업무·대화·휴식 적합도를 확인하는 서비스입니다. 최근 제보가 있으면 현재 혼잡도를, 부족하면 요일·시간대 패턴과 누적 제보로 예상 혼잡도를 보여주고, 최근 제보 시각과 누적 제보 수로 신뢰도를 함께 표시합니다.',
     stack: ['Java 21', 'Spring Boot', 'Spring Security', 'JWT', 'PostgreSQL', 'JUnit'],
@@ -231,6 +231,7 @@ const PROJECTS = [
     title: 'earDream', sub: '시니어 맞춤형 디지털 학습 앱',
     summary: 'AI 진단, 챗봇 학습, 미션 수행, 보상 흐름으로 시니어의 디지털 기기 사용을 돕는 학습 앱 기획입니다. 개발 전공 3명, 디자인 전공 2명이 참여했습니다.',
     stack: ['Figma', 'Notion', 'IA', 'User Flow', 'Prototype'],
+    gallery: [['award-eardream.jpg', '지역혁신 인재양성 연합 페스티벌 공모전 최우수상 상장 (2025.11.14, 팀원 이름은 가림)']],
     role: ['사용자 페르소나와 주요 기능 흐름 정리', 'IA 설계와 앱 프로토타입 제작 참여'],
     problem: '기능이 늘어나며 구조가 복잡해졌고, 주 사용자가 시니어라 쉬운 흐름이 중요했습니다.',
     solve: '기능을 주요 메뉴별로 재분류하고 진단 → 맞춤 미션 → 수행 확인 → 보상 → 마이페이지 흐름을 IA에 반영했습니다.'
@@ -243,18 +244,18 @@ const MORE = [
     ['2024.03 ~ 2027.02', '한양여자대학교 빅데이터과 재학 (학점 3.98 / 4.5)']
   ]],
   ['Experience', [
-    ['2026.03 ~', '캡스톤디자인 · 동행가드 — Spring Boot REST API 연동, Kotlin 앱 · React 관리자 웹'],
+    ['2026.03 ~ 2026.12', '캡스톤디자인 · 동행가드 — Spring Boot REST API 연동, Kotlin 앱 · React 관리자 웹'],
     ['2026.01', '시온정보시스템 일본 현장실습 — JSP · PostgreSQL 상수도 관리 웹 시스템 (팀)'],
-    ['2025.03 ~', '한양여자대학교 창업동아리 VALUABLE · 뉴클리어스 — 팀원에서 부회장']
+    ['2025.03 ~ 2026.12', '한양여자대학교 창업동아리 VALUABLE · 뉴클리어스 — 팀원 → 개발 대표 → 부회장']
   ]],
   ['Certificate', [
-    ['2026.05', 'Microsoft AI-900 (Azure AI Fundamentals)'],
-    ['2025.03', '데이터분석 준전문가 (ADsP) · 한국데이터산업진흥원']
+    ['2026.05.31', 'Microsoft AI-900 (Azure AI Fundamentals)'],
+    ['2025.03.21', '데이터분석 준전문가 (ADsP) · 한국데이터산업진흥원']
   ]],
   ['Award', [
-    ['2026.11', 'NEXT AI 교내 해커톤 장려상 · CatchUp AI'],
-    ['2025.12 ~ 2026.01', '어치브모먼트 블레이버스 인사이트톤 본선 진출 · Mido'],
-    ['2025.11', '지역혁신 인재양성 연합 페스티벌 공모전 최우수상 · earDream']
+    ['2026.11.06', 'NEXT AI 교내 해커톤 장려상 · CatchUp AI'],
+    ['2026.01', '어치브모먼트 블레이버스 인사이트톤 본선 진출 · Mido'],
+    ['2025.11.14', '지역혁신 인재양성 연합 페스티벌 공모전 최우수상 · earDream']
   ]]
 ];
 
@@ -343,8 +344,9 @@ function openModal(id, via = 'card') {
   $('#mSum').textContent = p.summary;
   $('#mTags').innerHTML = p.stack.map(s => `<span>${esc(s)}</span>`).join('');
   $('#mBody').innerHTML =
-    (p.img ? `<figure class="m-img"><img src="${SHOT + p.img}" alt="${esc(p.title)} 화면">${p.imgNote ? `<figcaption>${esc(p.imgNote)}</figcaption>` : ''}</figure>` + (p.gallery ? p.gallery.map(([f, c]) => `<figure class="m-img"><img src="${SHOT + f}" alt="${esc(p.title)} ${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('') : '')
-      : '') + (p.flow ? `<div class="m-flow"><h4>데이터 흐름</h4><ol class="flow">${p.flow.map(f => `<li>${esc(f)}</li>`).join('')}</ol></div>` : '') +
+    (p.img ? `<figure class="m-img"><img src="${SHOT + p.img}" alt="${esc(p.title)} 화면">${p.imgNote ? `<figcaption>${esc(p.imgNote)}</figcaption>` : ''}</figure>` : '') +
+    (p.gallery || []).map(([f, c]) => `<figure class="m-img${f.startsWith('award-') ? ' cert' : ''}"><img src="${SHOT + f}" alt="${esc(p.title)} ${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('') +
+    (p.flow ? `<div class="m-flow"><h4>데이터 흐름</h4><ol class="flow">${p.flow.map(f => `<li>${esc(f)}</li>`).join('')}</ol></div>` : '') +
     block('담당 역할', p.role) +
     block('AI 결과 검증 방식', p.verify) +
     (p.problem ? `<div class="m-block"><h4>문제</h4><p>${esc(p.problem)}</p></div><div class="m-block"><h4>해결 · 결과</h4><p>${esc(p.solve)}</p></div>` : '') +
